@@ -1,160 +1,238 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' mailto:; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://www.gstatic.com https://www.google.com https://apis.google.com https://accounts.google.com https://challenges.cloudflare.com https://plausible.io https://sdk.cashfree.com; connect-src 'self' https://finura-api-245877296154.asia-south1.run.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://firestore.googleapis.com https://firebaseinstallations.googleapis.com https://fcmregistrations.googleapis.com https://firebase.googleapis.com https://*.googleapis.com https://*.firebaseio.com https://*.firebasestorage.app https://accounts.google.com https://www.gstatic.com https://challenges.cloudflare.com https://plausible.io https://api.cashfree.com https://sandbox.cashfree.com; frame-src 'self' https://accounts.google.com https://*.firebaseapp.com https://finura-ecrp-20f2.firebaseapp.com https://challenges.cloudflare.com https://sdk.cashfree.com https://api.cashfree.com https://sandbox.cashfree.com https://payments.cashfree.com https://payments-test.cashfree.com https://www.google.com; worker-src 'self' blob:; child-src 'self' blob: https://accounts.google.com https://*.firebaseapp.com; upgrade-insecure-requests">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Developer docs — FINURA AI</title>
-<meta name="description" content="FINURA AI API quickstart: API keys, curl and JavaScript examples, credits, readiness at GET /readyz, and error codes 402 / 429.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Developer docs — FINURA AI">
-<meta property="og:description" content="FINURA AI API quickstart: API keys, curl and JavaScript examples, credits, readiness at GET /readyz, and error codes 402 / 429.">
-<meta property="og:image" content="https://finuraai.org/assets/logo-stacked.png">
-<meta property="og:url" content="https://finuraai.org/docs/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Developer docs — FINURA AI">
-<meta name="twitter:description" content="FINURA AI API quickstart: API keys, curl and JavaScript examples, credits, readiness at GET /readyz, and error codes 402 / 429.">
-<link rel="canonical" href="https://finuraai.org/docs/">
-<meta name="theme-color" content="#B75419">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="apple-touch-icon" href="/assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Quicksand:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css">
-</head>
-<body>
-<nav aria-label="Main"><div class="wrap">
-<a href="/" aria-label="FINURA AI home"><img src="/assets/logo-wordmark.png" alt="FINURA AI"></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
-<div class="nav-panel" id="nav-panel">
-<ul>
-<li><a href="/demo/">Live demo</a></li>
-<li><a href="/pricing/">Pricing</a></li>
-<li><a href="/docs/" aria-current="page">Docs</a></li>
-<li><a href="/app/">Dashboard</a></li>
-</ul>
-</div>
-<a class="btn p" data-auth-nav href="/auth/">Sign in</a>
-</div></nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Docs — FINURA AI</title>
+    <meta
+      name="description"
+      content="Developer quickstart for Finura — register agents, attach declarative policies, evaluate tool calls, trigger kill switches, and verify audit chains."
+    />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css?v=3" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a href="../" class="brand" aria-label="FINURA AI home">
+          <img src="../assets/logo-mark.svg" alt="" class="brand-mark" width="26" height="26" />
+          <img src="../assets/wordmark.svg" alt="FINURA AI" class="brand-wordmark" height="14" />
+        </a>
 
-<main class="docs">
-<section class="page-hero"><div class="wrap wrap-narrow">
-<span class="eyebrow">Developers</span>
-<h1>API quickstart</h1>
-<p class="lead">Authenticate with an API key (<code>fin_sk_…</code>) on metered <code>/v1</code> routes, or use a Firebase ID token on <code>/v1/account/*</code>. No secrets belong in this static site.</p>
-</div></section>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../#control" class="nav-link">Product</a>
+          <a href="../#workflows" class="nav-link">Workflows</a>
+          <a href="../#watch-demo" class="nav-link">Demo</a>
+          <a href="./" class="nav-link" aria-current="page">Docs</a>
+          <a href="../pricing/" class="nav-link">Pricing</a>
+        </nav>
 
-<section class="alt" style="padding-top:0"><div class="wrap wrap-narrow">
-<h2 id="get-a-key">1. Get an API key</h2>
-<p class="muted">Create an account, upgrade to <strong>Starter</strong> or higher, then create a key under Dashboard → API keys. The secret is shown once.</p>
-<pre><code>Authorization: Bearer fin_sk_live_…</code></pre>
-<p class="muted">Dashboard session calls use Firebase instead:</p>
-<pre><code>Authorization: Bearer &lt;Firebase ID token&gt;</code></pre>
+        <div class="nav-actions">
+          <a href="../contact/" class="btn btn--ghost btn--sm">Contact</a>
+          <a href="../#watch-demo" class="btn btn--primary btn--sm">Watch demo</a>
+          <button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
 
-<h2 id="base-url">2. Base URL</h2>
-<pre><code id="docs-base">https://finura-api-245877296154.asia-south1.run.app</code></pre>
+      <div class="mobile-drawer" data-mobile-drawer>
+        <a href="../">Home</a>
+        <a href="./">Docs</a>
+        <a href="../pricing/">Pricing</a>
+        <a href="../contact/" class="btn btn--primary">Get in touch</a>
+      </div>
+    </header>
 
-<h2 id="health">Health</h2>
-<p class="muted">Readiness probe (not <code>/healthz</code>):</p>
-<pre><code>curl -sS "$API_BASE/readyz"
-# {"status":"ready","database":"ok",…}</code></pre>
-<p class="muted">Public demo surface status: <code>GET /demo/health</code>.</p>
+    <main>
+      <section class="page-hero">
+        <div class="page-hero-inner">
+          <div class="eyebrow eyebrow--blue">Documentation</div>
+          <h1 class="display-h1" style="font-size: clamp(34px, 4.4vw, 52px)">
+            Integrate in <span class="serif-italic">minutes.</span>
+          </h1>
+          <p class="lead">
+            Register an agent, attach a policy pack, and evaluate actions before execution with a
+            single HTTP or SDK call.
+          </p>
+        </div>
+      </section>
 
-<h2 id="curl">3. curl — refund decision</h2>
-<p class="muted">Debits <strong>1 credit</strong>. Free / playground-only plans cannot call this with an API key (403).</p>
-<pre><code>curl -sS -X POST "$API_BASE/v1/financial-decisions/refunds" \
-  -H "Authorization: Bearer $FINURA_API_KEY" \
+      <section class="rail-wrap">
+        <div class="rail">
+          <div class="docs-layout">
+            <aside class="docs-nav" aria-label="Documentation sections">
+              <div class="docs-nav-sticky">
+                <a href="#quickstart">Quickstart</a>
+                <a href="#evaluate">Action Gate API</a>
+                <a href="#halt">Kill Switch</a>
+                <a href="#replay">Audit Replay</a>
+                <a href="#deploy">Deployment</a>
+              </div>
+            </aside>
+
+            <div class="docs-content">
+              <section class="docs-section" id="quickstart">
+                <div class="eyebrow">01 · Quickstart</div>
+                <h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 550; letter-spacing: -0.025em">
+                  Register an agent &amp; attach policies
+                </h2>
+                <p style="color: var(--ink-muted); max-width: 620px">
+                  Authenticate with a workspace Bearer token and register any autonomous agent along with the policy packs that govern its tools.
+                </p>
+                <div class="code-window" style="margin-top: 18px">
+                  <div class="code-topbar">
+                    <span class="mono" style="font-size: 11.5px; color: #b8b0a8">POST /v1/agents</span>
+                    <button type="button" class="copy-btn" data-copy-code="doc-code-1">Copy</button>
+                  </div>
+                  <div class="code-section">
+                    <pre class="code-pre" id="doc-code-1">curl -X POST https://api.finuraai.org/v1/agents \
+  -H "Authorization: Bearer fin_sk_live_..." \
   -H "Content-Type: application/json" \
-  -H "Idempotency-Key: $(uuidgen)" \
   -d '{
-    "transaction_id": "txn_123",
-    "amount": 250000,
-    "currency": "INR",
-    "evidence_refs": ["dispute_form:df_1"],
-    "model_output": { "refund_reason": "unauthorised_upi" }
-  }'</code></pre>
+    "agent_id": "release-agent",
+    "name": "CI/CD Release Agent",
+    "environment": "production",
+    "policy_pack_ids": ["runtime-safety", "sdlc-change-control"]
+  }'</pre>
+                  </div>
+                </div>
+              </section>
 
-<h2 id="js">4. JavaScript fetch</h2>
-<pre><code>const res = await fetch(`${API_BASE}/v1/financial-decisions/refunds`, {
-  method: "POST",
-  headers: {
-    Authorization: `Bearer ${process.env.FINURA_API_KEY}`,
-    "Content-Type": "application/json",
-    "Idempotency-Key": crypto.randomUUID(),
-  },
-  body: JSON.stringify({
-    transaction_id: "txn_123",
-    amount: 250000,
-    currency: "INR",
-    evidence_refs: ["dispute_form:df_1"],
-    model_output: { refund_reason: "unauthorised_upi" },
-  }),
-});
-if (res.status === 402) throw new Error("credits_exhausted");
-if (res.status === 429) throw new Error("quota_exceeded");
-const data = await res.json();</code></pre>
+              <section class="docs-section" id="evaluate">
+                <div class="eyebrow">02 · Action Gate</div>
+                <h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 550; letter-spacing: -0.025em">
+                  Evaluate actions before execution
+                </h2>
+                <p style="color: var(--ink-muted); max-width: 620px">
+                  Call <span class="mono">POST /v1/govern/evaluate</span> before any tool call or MCP command runs. Allowed calls return a scoped <span class="mono">authority_token</span>; high-risk calls pause for human approval.
+                </p>
+                <div class="code-window" style="margin-top: 18px">
+                  <div class="code-topbar">
+                    <span class="mono" style="font-size: 11.5px; color: #b8b0a8">POST /v1/govern/evaluate</span>
+                    <button type="button" class="copy-btn" data-copy-code="doc-code-2">Copy</button>
+                  </div>
+                  <div class="code-section">
+                    <pre class="code-pre" id="doc-code-2">curl -X POST https://api.finuraai.org/v1/govern/evaluate \
+  -H "Authorization: Bearer fin_sk_live_..." \
+  -H "Content-Type: application/json" \
+  -d '{
+    "agent_id": "release-agent",
+    "action_type": "deploy.production",
+    "parameters": { "service": "api", "version": "v2.14.0" },
+    "context": { "environment": "production" }
+  }'</pre>
+                  </div>
+                </div>
+              </section>
 
-<h2 id="goals">5. Goal runs</h2>
-<p class="muted"><code>POST /v1/goals</code> debits <strong>5 credits</strong> per run when authenticated with a self-serve API key.</p>
+              <section class="docs-section" id="halt">
+                <div class="eyebrow">03 · Kill Switch</div>
+                <h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 550; letter-spacing: -0.025em">
+                  Halt an agent or workspace immediately
+                </h2>
+                <p style="color: var(--ink-muted); max-width: 620px">
+                  Stop a single agent or trip the workspace kill switch to fail-close every subsequent tool call instantly.
+                </p>
+                <div class="code-window" style="margin-top: 18px">
+                  <div class="code-topbar">
+                    <span class="mono" style="font-size: 11.5px; color: #b8b0a8">Emergency Halt</span>
+                    <button type="button" class="copy-btn" data-copy-code="doc-code-3">Copy</button>
+                  </div>
+                  <div class="code-section">
+                    <pre class="code-pre" id="doc-code-3"># Stop a single agent
+curl -X POST https://api.finuraai.org/v1/agents/release-agent/kill \
+  -H "Authorization: Bearer fin_sk_live_..." \
+  -H "Content-Type: application/json" \
+  -d '{"reason": "Unexpected deployment loop"}'
 
-<h2 id="credits">Credits</h2>
-<ul class="price-features">
-<li>1 credit = 1 decision evaluation</li>
-<li>1 goal run = 5 credits</li>
-<li>Free: 50 credits/month, playground only, hard-capped</li>
-<li>Starter: 1,000/mo · Business: 7,500/mo · overage configurable</li>
-</ul>
-<p class="muted">Check balance: <code>GET /v1/account/credits</code> (Firebase Bearer) or watch <code>402 credits_exhausted</code> on metered routes.</p>
+# Or halt the entire workspace
+curl -X POST https://api.finuraai.org/v1/agents/kill-switch \
+  -H "Authorization: Bearer fin_sk_live_..." \
+  -H "Content-Type: application/json" \
+  -d '{"active": true, "reason": "Incident response"}'</pre>
+                  </div>
+                </div>
+              </section>
 
-<h2 id="errors">Errors</h2>
-<pre><code>{ "detail": { "code": "credits_exhausted", "message": "…" } }</code></pre>
-<div class="table-wrap" style="margin:18px 0 40px">
-<table class="data">
-<thead><tr><th>Code</th><th>HTTP</th><th>Meaning</th></tr></thead>
-<tbody>
-<tr><td><code>credits_exhausted</code></td><td>402</td><td>Hard cap / no remaining credits</td></tr>
-<tr><td><code>quota_exceeded</code></td><td>429</td><td>Rate or quota limit</td></tr>
-<tr><td><code>plan_not_allowed</code></td><td>403</td><td>Feature not on current plan</td></tr>
-<tr><td><code>billing_disabled</code></td><td>503</td><td>Billing flag off</td></tr>
-</tbody>
-</table>
-</div>
+              <section class="docs-section" id="replay">
+                <div class="eyebrow">04 · Replay</div>
+                <h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 550; letter-spacing: -0.025em">
+                  Verify authority &amp; inspect audit history
+                </h2>
+                <p style="color: var(--ink-muted); max-width: 620px">
+                  Every decision is sealed into a tamper-evident SHA-256 chain so engineering and security teams can replay exact inputs, rules, and outcomes.
+                </p>
+                <div class="code-window" style="margin-top: 18px">
+                  <div class="code-topbar">
+                    <span class="mono" style="font-size: 11.5px; color: #b8b0a8">Verify &amp; Replay</span>
+                    <button type="button" class="copy-btn" data-copy-code="doc-code-4">Copy</button>
+                  </div>
+                  <div class="code-section">
+                    <pre class="code-pre" id="doc-code-4">curl -X POST https://api.finuraai.org/v1/govern/actions/{action_id}/verify-authority \
+  -H "Authorization: Bearer fin_sk_live_..." \
+  -H "Content-Type: application/json" \
+  -d '{"authority_token": "fnr_auth_live_..."}'
 
-<h2 id="playground">Playground (no API key)</h2>
-<p class="muted">Signed-in users can run cases in the <a href="/app/playground/">browser playground</a> via <code>POST /v1/account/playground/decisions</code> without creating an API key.</p>
+curl -fsS https://api.finuraai.org/v1/govern/actions/{action_id} \
+  -H "Authorization: Bearer fin_sk_live_..."</pre>
+                  </div>
+                </div>
+              </section>
 
-<p class="inline-actions" style="margin-top:36px">
-<a class="btn p" href="/auth/">Create account</a>
-<a class="btn s" href="/pricing/">View pricing</a>
-</p>
-</div></section>
-</main>
+              <section class="docs-section" id="deploy">
+                <div class="eyebrow eyebrow--green">05 · Deployment</div>
+                <h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 550; letter-spacing: -0.025em">
+                  Flexible deployment
+                </h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 16px">
+                  <div style="padding: 18px; border-radius: 10px; background: var(--bg-subtle); border: 1px solid var(--line)">
+                    <strong style="font-size: 14px">Fail-Closed</strong>
+                    <p style="margin: 6px 0 0; font-size: 13px; color: var(--ink-muted)">
+                      Missing credentials or active kill switches reject execution by default.
+                    </p>
+                  </div>
+                  <div style="padding: 18px; border-radius: 10px; background: var(--bg-subtle); border: 1px solid var(--line)">
+                    <strong style="font-size: 14px">Cloud or VPC</strong>
+                    <p style="margin: 6px 0 0; font-size: 13px; color: var(--ink-muted)">
+                      Use our hosted API or run the container inside your own VPC with Postgres.
+                    </p>
+                  </div>
+                  <div style="padding: 18px; border-radius: 10px; background: var(--bg-subtle); border: 1px solid var(--line)">
+                    <strong style="font-size: 14px">Zero Lock-In</strong>
+                    <p style="margin: 6px 0 0; font-size: 13px; color: var(--ink-muted)">
+                      Plain JSON REST API and SDKs that wrap any model, tool, or CI pipeline.
+                    </p>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
 
-<footer><div class="wrap">
-<img src="/assets/logo-stacked.png" alt="FINURA AI">
-<div class="foot-links">
-<a href="/demo/">Live demo</a>
-<a href="/pricing/">Pricing</a>
-<a href="/app/">Dashboard</a>
-<a href="/enterprise/security.html">Security</a>
-<a href="/legal/terms/">Terms</a>
-<a href="/legal/privacy/">Privacy</a>
-<a href="/legal/refund/">Refunds</a>
-</div>
-<p>© 2026 FINURA AI Private Limited. All rights reserved.</p>
-</div></footer>
-<script src="/assets/js/config.js"></script>
-<script src="/assets/js/auth.js"></script>
-<script src="/assets/js/site.js"></script>
-<script src="/assets/js/nav-auth.js"></script>
-<script>
-(function () {
-  var el = document.getElementById("docs-base");
-  if (el && window.FINURA_CONFIG && window.FINURA_CONFIG.API_BASE) {
-    el.textContent = window.FINURA_CONFIG.API_BASE;
-  }
-})();
-</script>
-</body>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-bottom">
+          <span>© 2026 FINURA AI</span>
+          <div class="footer-legal">
+            <a href="../">Home</a>
+            <a href="../pricing/">Pricing</a>
+            <a href="../contact/">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../assets/app.js?v=3"></script>
+  </body>
 </html>
