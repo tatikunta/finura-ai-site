@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none" role="img" aria-label="TARQ by FINURA AI">
+  <g transform="translate(2, 2) scale(0.4)">
+    <circle cx="43" cy="41" r="26" stroke="#A84A14" stroke-width="11.5" />
+    <path d="M53.5 52.5 L67 66.5" stroke="#A84A14" stroke-width="8.5" stroke-linecap="round" />
+    <path d="M67 66.5 L83 62.5" stroke="#A84A14" stroke-width="7.5" stroke-linecap="round" />
+    <path d="M67 66.5 L71 84.5" stroke="#A84A14" stroke-width="7.5" stroke-linecap="round" />
+    <circle cx="53.5" cy="52.5" r="5" fill="#A84A14" />
+    <circle cx="83.5" cy="62.2" r="5.6" fill="#A84A14" />
+    <circle cx="71.2" cy="84.8" r="5.6" fill="#A84A14" />
+  </g>
+  <text x="50" y="24" fill="#1A1512" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="16" font-weight="600" letter-spacing="4.2">TARQ</text>
+  <text x="51" y="36" fill="#8F3C0D" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="8.2" font-weight="500" letter-spacing="1.6">BY FINURA AI</text>
+</svg>
