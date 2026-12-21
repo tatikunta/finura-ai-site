@@ -3,47 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FINURA AI — TARQ Zero-Trust Governance Layer for Autonomous Agents</title>
+    <title>FINURA AI — TARQ &amp; Agent Mesh</title>
     <meta
       name="description"
-      content="Intelligence proposes. TARQ decides. TARQ by FINURA AI is the Zero-Trust AI agent governance layer and multi-tool connector across Claude Code, Cursor, Codex, Antigravity, Grok Bots, OpenAI Bots, Muse, and MCP."
+      content="FINURA AI builds the trust layer for autonomous AI. Wrap existing agents with TARQ, or deploy born-governed agents with Agent Mesh."
     />
     <link rel="icon" type="image/svg+xml" href="./assets/logo-mark.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./assets/styles.css?v=4" />
+    <link rel="stylesheet" href="./assets/styles.css?v=9" />
   </head>
-  <body>
+  <body class="page-minimal">
     <!-- Minimalist Sticky Header -->
-    <header class="site-header">
-      <div class="nav-inner">
-        <a href="./" class="brand brand--dual" aria-label="FINURA AI — TARQ Governance Layer">
-          <span class="brand-parent">
-            <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="26" height="26" />
-            <img src="./assets/wordmark.svg" alt="FINURA AI" class="brand-wordmark" height="14" />
-          </span>
-          <span class="brand-sep" aria-hidden="true"></span>
-          <span class="brand-product">
-            <img src="./assets/tarq-logo.svg" alt="" class="brand-product-mark" width="17" height="17" />
-            <span class="brand-product-name">TARQ</span>
-          </span>
+    <header class="site-header site-header--minimal">
+      <div class="rl-container rl-nav-inner">
+        <a href="./" class="brand" aria-label="FINURA AI home">
+          <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="24" height="24" />
+          <img src="./assets/wordmark.svg" alt="FINURA AI" class="brand-wordmark" height="13" />
         </a>
 
         <nav class="nav-links" aria-label="Primary">
-          <a href="#control" class="nav-link">Product</a>
-          <a href="#workflows" class="nav-link">Workflows</a>
-          <a href="#watch-demo" class="nav-link" data-open-demo>Demo</a>
-          <a href="./docs/" class="nav-link">Docs</a>
-          <a href="./pricing/" class="nav-link">Pricing</a>
+          <a href="#products" class="nav-link">Products</a>
+          <a href="#tarq" class="nav-link">TARQ</a>
+          <a href="#agent-mesh" class="nav-link">Agent Mesh</a>
+          <a href="#compare" class="nav-link">Compare</a>
         </nav>
 
         <div class="nav-actions">
-          <a href="./contact/" class="btn btn--ghost btn--sm">Contact</a>
-          <button type="button" class="btn btn--primary btn--sm" data-open-demo>Watch demo</button>
+          <a href="./contact/" class="btn btn--dark btn--sm">Get in touch</a>
           <button
             type="button"
             class="nav-toggle"
@@ -59,553 +50,617 @@
       </div>
 
       <div class="mobile-drawer" data-mobile-drawer>
-        <a href="#control">Product</a>
-        <a href="#workflows">Workflows</a>
-        <a href="#watch-demo" data-open-demo>Watch demo</a>
-        <a href="./docs/">Docs</a>
-        <a href="./pricing/">Pricing</a>
-        <a href="./contact/" class="btn btn--primary">Get in touch</a>
+        <a href="#products">Products</a>
+        <a href="#tarq">TARQ</a>
+        <a href="#agent-mesh">Agent Mesh</a>
+        <a href="#compare">Compare</a>
+        <a href="./contact/" class="btn btn--dark">Get in touch</a>
       </div>
     </header>
 
     <main>
-      <!-- Hero -->
-      <section class="hero-canvas">
-        <div class="hero-inner">
-          <div class="hero-grid">
-            <div>
-              <div class="eyebrow eyebrow--neutral">
-                <img src="./assets/logo-mark.svg" alt="" width="15" height="15" aria-hidden="true" />
-                <span>FINURA AI</span>
-                <span style="opacity:0.45">·</span>
-                <img src="./assets/tarq-logo.svg" alt="" width="15" height="15" aria-hidden="true" />
-                <span>TARQ Governance Layer</span>
-              </div>
-              <h1 class="display-h1">
-                Intelligence proposes.<br />
-                TARQ <span class="serif-italic">decides.</span>
-              </h1>
-              <p class="hero-sub">
-                One Zero-Trust governance layer and multi-tool connector for every AI assistant,
-                coding IDE, and autonomous workflow — from Claude Code, Cursor, Codex, and
-                Antigravity to Grok Bots, OpenAI Bots, and Muse.
-              </p>
-              <div class="btn-row hero-actions">
-                <button type="button" class="btn btn--film btn--lg" data-open-demo>
-                  <span class="film-thumb" aria-hidden="true">
-                    <img src="./assets/demo-poster.jpg?v=5" alt="" />
-                    <span class="film-play-dot">
-                      <svg width="8" height="8" viewBox="0 0 12 12" fill="currentColor">
-                        <path d="M3 1.5l8 4.5-8 4.5V1.5z" />
-                      </svg>
-                    </span>
-                  </span>
-                  <span>Watch demo</span>
-                  <span class="film-dur">1:40</span>
-                </button>
-                <a href="#workflows" class="btn btn--primary btn--lg">
-                  <span>Where it fits</span>
-                  <span aria-hidden="true">↓</span>
-                </a>
-              </div>
-            </div>
+      <!-- 1. Centered Editorial Hero + Original Cursor-Reactive TARQ / Agent Mesh Edge Fields -->
+      <section class="uni-hero-band" data-field-zone>
+        <div class="finura-field finura-field--left" data-finura-field="tarq" data-variant="light" aria-hidden="true">
+          <canvas></canvas>
+        </div>
+        <div class="finura-field finura-field--right" data-finura-field="mesh" data-variant="light" aria-hidden="true">
+          <canvas></canvas>
+        </div>
 
-            <!-- Quiet Live Gate Preview -->
-            <div class="hero-signal-card" aria-label="Live action gate signal">
-              <div class="signal-head">
-                <span class="signal-label">
-                  <img src="./assets/tarq-logo.svg" alt="" width="15" height="15" aria-hidden="true" />
-                  TARQ Action Gate
-                </span>
-                <span class="live-pill">
-                  <span class="live-dot" aria-hidden="true"></span>
-                  Active
-                </span>
-              </div>
-
-              <div class="waveform-box" data-waveform aria-hidden="true">
-                <div class="waveform-divider"></div>
-              </div>
-              <div class="waveform-tags">
-                <span>Agent proposals</span>
-                <span>Governed execution →</span>
-              </div>
-
-              <div class="telemetry-ticker">
-                <span class="ticker-msg" data-ticker-msg>
-                  deploy.production paused — awaiting human sign-off
-                </span>
-                <span class="ticker-meta" data-ticker-meta>14 ms</span>
-              </div>
-            </div>
+        <div class="rl-container uni-hero-center">
+          <div class="uni-eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>FINURA AI · Product Suite</span>
           </div>
 
-          <!-- Quiet Compatibility Line -->
-          <div class="hero-trust">
-            <span class="trust-label">One plugin across every AI surface</span>
-            <div class="trust-items">
-              <span class="trust-item">Claude Code</span>
-              <span class="trust-item">Cursor (Grok Build)</span>
-              <span class="trust-item">Antigravity</span>
-              <span class="trust-item">Codex</span>
-              <span class="trust-item">Grok Bots</span>
-              <span class="trust-item">OpenAI Bots</span>
-              <span class="trust-item">Muse</span>
-              <span class="trust-item">MCP</span>
-            </div>
+          <h1 class="uni-hero-h1">
+            <span class="rl-muted">Every agent.</span>
+            <span class="rl-strong">One <span class="serif-italic">conscience.</span></span>
+          </h1>
+
+          <p class="uni-hero-sub">
+            Wrap the agents you already run with <strong>TARQ</strong>, or deploy born-governed
+            teams with <strong>Agent Mesh</strong>.
+          </p>
+
+          <div class="uni-hero-actions">
+            <a href="#products" class="btn btn--dark btn--lg">
+              <span>Explore products</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <button type="button" class="btn btn--film btn--lg" data-open-film="tarq">
+              <span class="film-thumb" aria-hidden="true">
+                <img src="./assets/demo-poster.jpg?v=5" alt="" width="34" height="22" />
+                <span class="film-play-dot">
+                  <svg width="7" height="7" viewBox="0 0 12 12" fill="currentColor">
+                    <path d="M3 1.5l8 4.5-8 4.5V1.5z" />
+                  </svg>
+                </span>
+              </span>
+              <span>Watch films</span>
+            </button>
+          </div>
+
+          <!-- Minimal 2-Card Anchor Strip -->
+          <div class="uni-hero-products" aria-label="FINURA AI products">
+            <a href="#tarq" class="uni-hero-product-card">
+              <div class="uni-hp-top">
+                <span class="uni-product-chip">
+                  <img src="./assets/tarq-logo.svg" alt="" width="18" height="18" />
+                  <strong>TARQ</strong>
+                </span>
+                <span class="rl-tag">01</span>
+              </div>
+              <p class="uni-hp-desc">Zero-Trust governance for existing IDEs, bots, and MCP tools.</p>
+              <span class="rl-tile-arrow" aria-hidden="true">↓</span>
+            </a>
+
+            <a href="#agent-mesh" class="uni-hero-product-card">
+              <div class="uni-hp-top">
+                <span class="uni-product-chip">
+                  <img src="./assets/agent-mesh-logo.svg" alt="" width="18" height="18" />
+                  <strong>Agent Mesh</strong>
+                </span>
+                <span class="rl-tag">02</span>
+              </div>
+              <p class="uni-hp-desc">Governed agents across every team — safe from the first prompt.</p>
+              <span class="rl-tile-arrow" aria-hidden="true">↓</span>
+            </a>
           </div>
         </div>
       </section>
 
-      <!-- Section 1: Low-Voice Core Statement + 4 Minimal Properties -->
-      <section class="rail-wrap rail-wrap--subtle">
-        <div class="rail">
-          <div class="section-pad reveal">
-            <div class="eyebrow">Why TARQ</div>
-            <h2 class="section-h2">
-              Agents can write and plan.
-              <span class="muted">They need TARQ to act safely.</span>
+      <!-- 2. Suite Overview — Minimal Nested Tonal Bento (Copy-Top / UI-Bottom) -->
+      <section class="rl-section uni-mid-section" id="products">
+        <div class="uni-gutter-wrap">
+          <div class="uni-head-row reveal">
+            <h2 class="uni-section-h2">
+              <span class="rl-muted">Two products.</span> One core.
             </h2>
-            <p class="lead">
-              Whether a coding agent runs a shell command in Claude Code or Cursor, an Antigravity
-              workflow calls an MCP server, or a Grok or OpenAI bot triggers an external webhook,
-              TARQ evaluates every step before execution — and catches cross-tool exfiltration
-              chains across platforms.
+            <p class="uni-head-sub">
+              One deterministic policy engine, packaged for how your team ships.
             </p>
           </div>
 
-          <div class="kpi-grid reveal">
-            <div class="kpi-cell">
-              <div class="kpi-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M12 7v5l3 2" stroke-linecap="round" />
-                </svg>
+          <div class="uni-bento-2 reveal">
+            <!-- TARQ Card -->
+            <article class="uni-shell-card">
+              <div class="uni-shell-copy">
+                <div class="uni-card-brand-row">
+                  <img src="./assets/tarq-logo.svg" alt="" width="22" height="22" />
+                  <h3 class="uni-card-title">TARQ</h3>
+                  <span class="rl-tag rl-tag--soft">Control Plane</span>
+                </div>
+                <p class="uni-card-body">
+                  Intercept every tool call across coding IDEs, personal bots, and custom agents.
+                </p>
               </div>
-              <div class="kpi-value">&lt;20 ms</div>
-              <p class="kpi-caption">deterministic + ML guardrail check per tool call</p>
-            </div>
+              <div class="uni-inset-ui">
+                <div class="uni-ui-row">
+                  <span class="uni-ui-label">Surfaces</span>
+                  <span class="rl-tag">Claude · Cursor · Codex · MCP</span>
+                </div>
+                <div class="uni-ui-row">
+                  <span class="uni-ui-label">Latency</span>
+                  <span class="uni-skel uni-skel--short" aria-hidden="true"></span>
+                  <span class="rl-status-pill rl-status-pill--green">&lt; 20 ms</span>
+                </div>
+                <div class="uni-ui-row">
+                  <span class="uni-ui-label">Setup</span>
+                  <span class="uni-skel" aria-hidden="true"></span>
+                  <span class="uni-val">1 hook or URL</span>
+                </div>
+              </div>
+              <div class="uni-card-links">
+                <a href="#tarq" class="rl-text-link">Explore <span aria-hidden="true">↓</span></a>
+                <button type="button" class="uni-link-btn" data-open-film="tarq">Film (1:40)</button>
+                <a href="./contact/" class="uni-link-btn">Get access →</a>
+              </div>
+            </article>
 
-            <div class="kpi-cell">
-              <div class="kpi-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M12 3l7 4v5c0 5-3 8-7 9-4-1-7-4-7-9V7l7-4z" />
-                </svg>
+            <!-- Agent Mesh Card -->
+            <article class="uni-shell-card">
+              <div class="uni-shell-copy">
+                <div class="uni-card-brand-row">
+                  <img src="./assets/agent-mesh-logo.svg" alt="" width="22" height="22" />
+                  <h3 class="uni-card-title">Agent Mesh</h3>
+                  <span class="rl-tag rl-tag--soft">Governed Agents</span>
+                </div>
+                <p class="uni-card-body">
+                  Deploy governed agents with private RAG, approvals, and audit proof built in.
+                </p>
               </div>
-              <div class="kpi-value">3-Tier Halt</div>
-              <p class="kpi-caption">instant Pause, Revoke &amp; Isolate kill switch</p>
-            </div>
-
-            <div class="kpi-cell">
-              <div class="kpi-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" />
-                  <circle cx="9" cy="7" r="4" />
-                  <path d="M22 21v-2a4 4 0 00-3-3.87" />
-                </svg>
+              <div class="uni-inset-ui">
+                <div class="uni-ui-row">
+                  <span class="uni-ui-label">Catalog</span>
+                  <span class="rl-tag">Born-governed library</span>
+                </div>
+                <div class="uni-ui-row">
+                  <span class="uni-ui-label">Approvals</span>
+                  <span class="uni-skel uni-skel--short" aria-hidden="true"></span>
+                  <span class="rl-status-pill rl-status-pill--green">Slack · Web</span>
+                </div>
+                <div class="uni-ui-row">
+                  <span class="uni-ui-label">Setup</span>
+                  <span class="uni-skel" aria-hidden="true"></span>
+                  <span class="uni-val">Under 5 min</span>
+                </div>
               </div>
-              <div class="kpi-value">JIT &amp; HITL</div>
-              <p class="kpi-caption">short-lived NHI keys &amp; four-eyes approvals</p>
-            </div>
-
-            <div class="kpi-cell">
-              <div class="kpi-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <rect x="4" y="11" width="16" height="9" rx="2" />
-                  <path d="M8 11V7a4 4 0 118 0v4" />
-                </svg>
+              <div class="uni-card-links">
+                <a href="#agent-mesh" class="rl-text-link">Explore <span aria-hidden="true">↓</span></a>
+                <button type="button" class="uni-link-btn" data-open-film="mesh">Film (1:40)</button>
+                <a href="./contact/" class="uni-link-btn">Get access →</a>
               </div>
-              <div class="kpi-value">5 Frameworks</div>
-              <p class="kpi-caption">one-click NIST, ISO 42001, EU AI Act, GDPR &amp; DPDP</p>
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Section 2: Control Layer (3 Quiet Cards) -->
-      <section class="rail-wrap" id="control">
-        <div class="rail">
-          <div class="section-pad reveal">
-            <div class="eyebrow eyebrow--blue">TARQ Control Layer</div>
-            <h2 class="section-h2">
-              Discover, gate, and halt
-              <span class="muted">across every tool and workflow.</span>
+      <!-- 2b. Same agent, different outcome -->
+      <section class="rl-section uni-mid-section uni-mid-section--tight" aria-labelledby="outcome-h">
+        <div class="uni-gutter-wrap">
+          <div class="uni-head-row reveal">
+            <h2 class="uni-section-h2" id="outcome-h">
+              <span class="rl-muted">Same agent.</span> Very different outcome.
             </h2>
-
-            <div class="control-grid">
-              <!-- Card 1 -->
-              <article class="control-card">
-                <div class="control-copy">
-                  <h3 class="control-title">Gate every tool call</h3>
-                  <p class="control-desc">
-                    Evaluate proposed actions against declarative rules in shadow or enforce mode.
-                  </p>
-                </div>
-
-                <div class="ui-frame">
-                  <div class="ui-frame-head">
-                    <span>Action Stream</span>
-                    <span class="live-pill"><span class="live-dot"></span>Live</span>
-                  </div>
-                  <div class="ui-row">
-                    <div class="ui-row-left">
-                      <span class="ui-row-name">git.merge_pr</span>
-                      <span class="ui-row-sub">staging · CI green</span>
-                    </div>
-                    <span class="pill pill--green">Allowed</span>
-                  </div>
-                  <div class="ui-row">
-                    <div class="ui-row-left">
-                      <span class="ui-row-name">shell.exec</span>
-                      <span class="ui-row-sub">runtime-safety</span>
-                    </div>
-                    <span class="pill pill--red">Blocked</span>
-                  </div>
-                  <div class="ui-row">
-                    <div class="ui-row-left">
-                      <span class="ui-row-name">deploy.production</span>
-                      <span class="ui-row-sub">sdlc-change-control</span>
-                    </div>
-                    <span class="pill pill--amber">Pending</span>
-                  </div>
-                </div>
-              </article>
-
-              <!-- Card 2 -->
-              <article class="control-card">
-                <div class="control-copy">
-                  <h3 class="control-title">Pause when risk rises</h3>
-                  <p class="control-desc">
-                    Route high-impact changes to a human reviewer before anything touches
-                    production.
-                  </p>
-                </div>
-
-                <div class="ui-frame">
-                  <div class="ui-frame-head">
-                    <span>Decision Trace</span>
-                    <span class="mono" style="font-size: 11px; color: var(--ink-muted)">#9f4c…e81a</span>
-                  </div>
-                  <div class="ui-row">
-                    <div class="ui-row-left">
-                      <span class="ui-row-name">terraform.apply</span>
-                      <span class="ui-row-sub">infra-agent · prod</span>
-                    </div>
-                    <span class="pill pill--slate">Matched</span>
-                  </div>
-                  <div class="ui-row ui-row--highlight">
-                    <div class="ui-row-left">
-                      <span class="ui-row-name">Production mutation</span>
-                      <span class="ui-row-sub">Approval required before apply</span>
-                    </div>
-                    <span class="pill pill--amber">Paused</span>
-                  </div>
-                  <div class="ui-row">
-                    <div class="ui-row-left">
-                      <span class="ui-row-name">Audit record</span>
-                      <span class="ui-row-sub">tool_executed: false</span>
-                    </div>
-                    <span class="pill pill--green">Sealed</span>
-                  </div>
-                </div>
-              </article>
-
-              <!-- Card 3 -->
-              <article class="control-card">
-                <div class="control-copy">
-                  <h3 class="control-title">Halt any agent instantly</h3>
-                  <p class="control-desc">
-                    Enforce scoped authority tokens and stop misbehaving agents in one click.
-                  </p>
-                </div>
-
-                <div class="ui-frame">
-                  <div class="ui-frame-head">
-                    <span>Authority &amp; Kill Switch</span>
-                    <span class="pill pill--green" data-kill-pill>Enforce</span>
-                  </div>
-
-                  <div class="ui-row ui-row--highlight" style="flex-direction: column; align-items: stretch">
-                    <div style="display: flex; justify-content: space-between; align-items: center">
-                      <span class="ui-row-name">release-agent</span>
-                      <span class="pill pill--amber">2 approvals</span>
-                    </div>
-                    <div class="chip-row">
-                      <span class="mono-chip">prod</span>
-                      <span class="mono-chip">scoped-token</span>
-                      <span class="mono-chip">audit-on</span>
-                    </div>
-                  </div>
-
-                  <div class="kill-toggle-row">
-                    <div>
-                      <div style="font-weight: 550; font-size: 12px">Kill Switch</div>
-                      <div style="font-size: 11px; color: var(--ink-muted)" data-kill-text>
-                        Workspace switch armed
-                      </div>
-                    </div>
-                    <button
-                      type="button"
-                      role="switch"
-                      aria-checked="false"
-                      aria-label="Toggle interactive kill switch preview"
-                      class="switch-btn"
-                      data-kill-switch
-                    >
-                      <span class="switch-knob"></span>
-                    </button>
-                  </div>
-                </div>
-              </article>
+            <p class="uni-head-sub">What happens to one risky run, with and without FINURA AI.</p>
+          </div>
+          <div class="uni-ba-grid reveal">
+            <div class="uni-shell-card uni-shell-card--compact">
+              <h3 class="uni-ba-label">Without FINURA</h3>
+              <div class="uni-code">
+                <div><span class="uni-c-mut">agent ›</span> deploy.production</div>
+                <div><span class="uni-c-mut">agent ›</span> shell.exec rm -rf /data</div>
+                <div><span class="uni-c-mut">agent ›</span> send_email(<span class="uni-c-red">AWS_SECRET_KEY…</span>)</div>
+                <div class="uni-c-red">✕ executed. No record. No approval.</div>
+              </div>
+            </div>
+            <div class="uni-shell-card uni-shell-card--compact">
+              <h3 class="uni-ba-label uni-ba-label--accent">With FINURA</h3>
+              <div class="uni-code">
+                <div><span class="uni-c-mut">agent ›</span> deploy.production <span class="uni-c-amb">→ 2/2 approval</span></div>
+                <div><span class="uni-c-mut">agent ›</span> shell.exec rm -rf <span class="uni-c-red">→ blocked</span></div>
+                <div><span class="uni-c-mut">agent ›</span> send_email <span class="uni-c-grn">→ secret redacted</span></div>
+                <div class="uni-c-grn">✓ Receipt FIN-9F4A21 · signed SHA-256</div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Section 3: Universal SDLC & Agent Workflows (4-Tab Split) -->
-      <section class="rail-wrap" id="workflows">
-        <div class="rail">
-          <div class="section-pad reveal" style="padding-bottom: 40px">
-            <div class="eyebrow">Where TARQ fits</div>
-            <div class="split-header" style="margin-bottom: 0">
-              <h2 class="section-h2">
-                Multi-tool governance across
-                <span class="muted">IDEs, assistants, and workflows.</span>
-              </h2>
+      <!-- 2c. How it works -->
+      <section class="rl-section uni-mid-section uni-mid-section--tight" aria-labelledby="steps-h">
+        <div class="uni-gutter-wrap">
+          <div class="uni-head-row reveal">
+            <h2 class="uni-section-h2" id="steps-h">
+              <span class="rl-muted">Live in an afternoon.</span> Not a quarter.
+            </h2>
+          </div>
+          <div class="uni-steps reveal">
+            <div class="uni-step">
+              <span class="uni-step-dot">1</span>
+              <h3 class="uni-pillar-h3">Connect</h3>
+              <p class="uni-pillar-p">Add one hook or base URL in front of your agents. No rewrites.</p>
+              <span class="uni-step-chip">1 line of config</span>
+            </div>
+            <div class="uni-step">
+              <span class="uni-step-dot">2</span>
+              <h3 class="uni-pillar-h3">Observe</h3>
+              <p class="uni-pillar-p">Shadow mode maps every action without slowing anyone down.</p>
+              <span class="uni-step-chip">nothing blocked · all visible</span>
+            </div>
+            <div class="uni-step">
+              <span class="uni-step-dot">3</span>
+              <h3 class="uni-pillar-h3">Enforce</h3>
+              <p class="uni-pillar-p">Turn on approvals, redaction, and the kill switch when you are ready.</p>
+              <span class="uni-step-chip">policy: enforce</span>
             </div>
           </div>
+        </div>
+      </section>
 
-          <div class="scenario-tabs reveal" role="tablist" aria-label="Universal agent workflows">
-            <button type="button" class="scenario-tab" role="tab" aria-selected="true" data-scenario-tab="code">
-              Coding IDEs
-            </button>
-            <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario-tab="deploy">
-              Assistants &amp; Bots
-            </button>
-            <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario-tab="tools">
-              Multi-Tool &amp; MCP
-            </button>
-            <button type="button" class="scenario-tab" role="tab" aria-selected="false" data-scenario-tab="data">
-              Zero-Trust &amp; Audit
-            </button>
-          </div>
+      <!-- 3. Quiet Editorial Statement Band (Runlayer Palate Cleanser) -->
+      <section class="uni-quote-band" aria-label="Guiding principle">
+        <div class="uni-gutter-wrap reveal">
+          <p class="uni-quote-text">
+            <span class="rl-muted">“Trust doesn’t belong in a system prompt.</span> It belongs underneath it.<span class="rl-muted">”</span>
+          </p>
+          <span class="uni-quote-meta">FINURA AI · Built for every workflow</span>
+        </div>
+      </section>
 
-          <div class="scenario-stage reveal">
-            <div class="scenario-left">
-              <div>
-                <div class="eyebrow eyebrow--green" data-sc-badge>Code &amp; Pull Requests</div>
-                <h3 class="scenario-headline">
-                  <span data-sc-title>Autonomous in staging, reviewed in main.</span>
-                  <span class="muted" data-sc-muted>
-                    Let coding agents open branches and merge passing staging PRs while gating
-                    protected branches and critical paths.
-                  </span>
-                </h3>
-              </div>
-
-              <div>
-                <div class="scenario-kpis" data-sc-kpis>
-                  <div>
-                    <div class="scenario-kpi-val">Auto</div>
-                    <div class="scenario-kpi-lbl">staging merges when CI passes</div>
-                  </div>
-                  <div>
-                    <div class="scenario-kpi-val">Gated</div>
-                    <div class="scenario-kpi-lbl">main &amp; release branch rules</div>
-                  </div>
-                  <div>
-                    <div class="scenario-kpi-val">Traced</div>
-                    <div class="scenario-kpi-lbl">every diff &amp; policy check logged</div>
-                  </div>
-                </div>
-                <a href="./docs/#evaluate" class="matrix-link" data-sc-cta>
-                  See how to integrate <span aria-hidden="true">→</span>
+      <!-- 4. Product 01 Deep Dive: TARQ (Copy-Left / Live Gate UI-Right) -->
+      <section class="rl-section uni-mid-section uni-mid-section--tight" id="tarq">
+        <div class="uni-gutter-wrap">
+          <article class="uni-feature-split reveal">
+            <div class="uni-feature-copy">
+              <span class="uni-kicker-brand">
+                <img src="./assets/tarq-logo.svg" alt="" width="16" height="16" />
+                <span>01 · TARQ</span>
+              </span>
+              <h2 class="uni-section-h2">
+                <span class="rl-muted">Govern every agent</span> you already use.
+              </h2>
+              <p class="uni-feature-sub">
+                Drop TARQ in front of Claude Code, Cursor, Antigravity, Codex, Grok Bots, and MCP
+                servers without rewriting a single line.
+              </p>
+              <div class="uni-inline-actions">
+                <button type="button" class="btn btn--dark btn--sm" data-open-film="tarq">
+                  <span>Watch film</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
+                <a href="./contact/" class="btn btn--secondary btn--sm">
+                  <span>Get access</span>
+                  <span aria-hidden="true">→</span>
                 </a>
               </div>
             </div>
 
-            <div class="scenario-right">
-              <div class="trace-glass-card">
-                <div class="trace-card-head">
-                  <span data-sc-card-title>git.merge_pr · staging</span>
-                  <span class="pill pill--green" data-sc-card-badge>Allowed</span>
+            <div class="uni-feature-stage">
+              <div class="uni-ambient-glow" aria-hidden="true"></div>
+              <div class="uni-inset-ui uni-inset-ui--lg">
+                <div class="rl-vig-head">
+                  <span>TARQ Action Gate</span>
+                  <span class="rl-status-pill rl-status-pill--green" data-kill-pill>Enforce</span>
                 </div>
-                <div data-sc-meters>
-                  <div class="meter-row">
-                    <div class="meter-meta">
-                      <span>CI &amp; policy checks</span>
-                      <strong>Passed</strong>
-                    </div>
-                    <div class="meter-track">
-                      <div class="meter-fill meter-fill--green" style="width: 100%"></div>
-                    </div>
+                <div class="rl-vig-step">
+                  <span>git.merge_pr · staging</span>
+                  <span class="rl-status-pill rl-status-pill--green" data-tarq-s1>Allowed</span>
+                </div>
+                <div class="rl-vig-step rl-vig-step--mid">
+                  <span>deploy.production</span>
+                  <span class="rl-status-pill rl-status-pill--amber" data-tarq-s2>2 / 2 approval</span>
+                </div>
+                <div class="rl-vig-step">
+                  <span>shell.exec · rm -rf</span>
+                  <span class="rl-status-pill rl-status-pill--red">Blocked</span>
+                </div>
+
+                <!-- 3-Tier Kill Switch Selector -->
+                <div class="uni-kill-tier">
+                  <div class="uni-kill-meta">
+                    <span class="rl-vig-toggle-lbl">3-Tier Kill Switch</span>
+                    <span class="rl-vig-toggle-sub" data-kill-text>Live enforcement armed</span>
                   </div>
-                  <div class="meter-row">
-                    <div class="meter-meta">
-                      <span>Protected branch risk</span>
-                      <strong>Low · staging</strong>
-                    </div>
-                    <div class="meter-track">
-                      <div class="meter-fill meter-fill--accent" style="width: 18%"></div>
-                    </div>
+                  <div class="uni-tier-pills" role="group" aria-label="Kill switch state preview">
+                    <button type="button" class="uni-tier-btn" aria-pressed="true" data-kill-mode="enforce">Active</button>
+                    <button type="button" class="uni-tier-btn" aria-pressed="false" data-kill-mode="pause">Pause</button>
+                    <button type="button" class="uni-tier-btn uni-tier-btn--danger" aria-pressed="false" data-kill-mode="isolate">Isolate</button>
                   </div>
                 </div>
-                <div class="trace-footnote">
-                  <span data-sc-foot-left>pack: sdlc-change-control</span>
-                  <span data-sc-foot-right>latency: 11 ms</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="uni-pillars-3 reveal">
+            <div class="uni-shell-card uni-shell-card--compact">
+              <div class="uni-mini-ui-bar" aria-hidden="true">
+                <span class="uni-micro-dot"></span>
+                <span class="uni-skel uni-skel--w55"></span>
+                <span class="uni-micro-tag">Shadow</span>
+              </div>
+              <h3 class="uni-pillar-h3">Observe shadow AI</h3>
+              <p class="uni-pillar-p">Map every IDE hook, bot, and MCP tool before enforcing rules.</p>
+            </div>
+            <div class="uni-shell-card uni-shell-card--compact">
+              <div class="uni-mini-ui-bar" aria-hidden="true">
+                <span class="uni-micro-dot uni-micro-dot--amber"></span>
+                <span class="uni-skel uni-skel--w45"></span>
+                <span class="uni-micro-tag">DLP</span>
+              </div>
+              <h3 class="uni-pillar-h3">Block before execution</h3>
+              <p class="uni-pillar-p">Stop prompt injection, secret leaks, and destructive calls live.</p>
+            </div>
+            <div class="uni-shell-card uni-shell-card--compact">
+              <div class="uni-mini-ui-bar" aria-hidden="true">
+                <span class="uni-micro-dot uni-micro-dot--green"></span>
+                <span class="uni-skel uni-skel--w60"></span>
+                <span class="uni-micro-tag">SHA-256</span>
+              </div>
+              <h3 class="uni-pillar-h3">Prove every action</h3>
+              <p class="uni-pillar-p">Signed audit trails for NIST, ISO 42001, EU AI Act, and DPDP.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Product 02 Deep Dive: Agent Mesh (UI-Left / Copy-Right) -->
+      <section class="rl-section uni-mid-section uni-mid-section--tight" id="agent-mesh">
+        <div class="uni-gutter-wrap">
+          <article class="uni-feature-split uni-feature-split--flip reveal">
+            <div class="uni-feature-stage">
+              <div class="uni-ambient-glow" aria-hidden="true"></div>
+              <div class="uni-inset-ui uni-inset-ui--lg">
+                <div class="rl-vig-head">
+                  <span>Agent Mesh</span>
+                  <div class="uni-mini-tabs" role="tablist" aria-label="Sample Agent Mesh agents">
+                    <button type="button" class="uni-mini-tab" role="tab" aria-selected="true" data-mesh-tab="support">Support</button>
+                    <button type="button" class="uni-mini-tab" role="tab" aria-selected="false" data-mesh-tab="invoice">Invoice AP</button>
+                    <button type="button" class="uni-mini-tab" role="tab" aria-selected="false" data-mesh-tab="contract">Contracts</button>
+                  </div>
                 </div>
+
+                <!-- Animated Request Pulse Track -->
+                <div class="uni-pulse-track" aria-hidden="true">
+                  <span class="uni-pulse-dot"></span>
+                </div>
+
+                <div class="rl-vig-row">
+                  <span class="rl-vig-name">01 · DLP Filter</span>
+                  <span class="rl-status-pill rl-status-pill--green" data-mesh-dlp>PII masked · 6 ms</span>
+                </div>
+                <div class="rl-vig-row">
+                  <span class="rl-vig-name">02 · Private RAG</span>
+                  <span class="uni-val uni-mono-val" data-mesh-rag>Refund SOP v2.4 cited</span>
+                </div>
+                <div class="rl-vig-row rl-vig-step--mid">
+                  <span class="rl-vig-name">03 · Human Gate</span>
+                  <span class="rl-status-pill rl-status-pill--amber" data-mesh-gate>Slack approval</span>
+                </div>
+                <div class="rl-vig-row">
+                  <span class="rl-vig-name">04 · Audit Proof</span>
+                  <span class="rl-tag rl-tag--soft" data-mesh-proof>FINURA-CERT-9F4A21</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="uni-feature-copy">
+              <span class="uni-kicker-brand">
+                <img src="./assets/agent-mesh-logo.svg" alt="" width="16" height="16" />
+                <span>02 · AGENT MESH</span>
+              </span>
+              <h2 class="uni-section-h2">
+                <span class="rl-muted">Governed agents.</span> Built to work.
+              </h2>
+              <p class="uni-feature-sub">
+                Choose a born-governed workflow, attach private docs, and approve high-risk actions
+                in Slack or the web workspace.
+              </p>
+              <div class="uni-inline-actions">
+                <button type="button" class="btn btn--dark btn--sm" data-open-film="mesh">
+                  <span>Watch film</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
+                <a href="./contact/" class="btn btn--secondary btn--sm">
+                  <span>Get access</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="uni-pillars-3 reveal">
+            <div class="uni-shell-card uni-shell-card--compact">
+              <h3 class="uni-pillar-h3">Workflow-native agents</h3>
+              <p class="uni-pillar-p">Support, Invoice AP, HR, Contracts, Sales, Compliance, Ops, and DevOps.</p>
+              <div class="uni-mini-ui-bar" aria-hidden="true">
+                <span class="uni-micro-tag">Born-governed</span>
+                <span class="uni-skel uni-skel--w55"></span>
+              </div>
+            </div>
+            <div class="uni-shell-card uni-shell-card--compact">
+              <h3 class="uni-pillar-h3">Slack &amp; web approvals</h3>
+              <p class="uni-pillar-p">Run agents across Slack, email, widgets, schedules, or MCP.</p>
+              <div class="uni-mini-ui-bar" aria-hidden="true">
+                <span class="uni-micro-dot uni-micro-dot--amber"></span>
+                <span class="uni-skel uni-skel--w50"></span>
+                <span class="uni-micro-tag">HITL</span>
+              </div>
+            </div>
+            <div class="uni-shell-card uni-shell-card--compact">
+              <h3 class="uni-pillar-h3">Private docs &amp; 90s keys</h3>
+              <p class="uni-pillar-p">Org-scoped PDF/DOCX/XLSX RAG with KMS leases and zero training.</p>
+              <div class="uni-mini-ui-bar" aria-hidden="true">
+                <span class="uni-micro-dot uni-micro-dot--green"></span>
+                <span class="uni-skel uni-skel--w45"></span>
+                <span class="uni-micro-tag">KMS</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Section 4: Developers Split + Minimal Code Window -->
-      <section class="rail-wrap" id="developers">
-        <div class="rail">
-          <div class="section-pad reveal">
-            <div class="dev-grid">
-              <div>
-                <div class="eyebrow eyebrow--blue">Developers &amp; Connectors</div>
-                <h2 class="section-h2">
-                  Plug TARQ into any stack.
-                  <span class="muted">Zero rewrite needed.</span>
-                </h2>
-                <p class="lead">
-                  Install TARQ as a native MCP plugin, IDE hook, or base-URL proxy across Claude
-                  Code, Cursor (Grok Build), Codex, Antigravity, Grok Bots, OpenAI Bots, and Muse.
-                </p>
-
-                <div class="stack-chips">
-                  <span class="stack-chip">Claude Code</span>
-                  <span class="stack-chip">Cursor (Grok Build)</span>
-                  <span class="stack-chip">Antigravity</span>
-                  <span class="stack-chip">Codex</span>
-                  <span class="stack-chip">Grok Bots</span>
-                  <span class="stack-chip">OpenAI Bots</span>
-                  <span class="stack-chip">Muse</span>
-                  <span class="stack-chip">MCP</span>
-                  <span class="stack-chip">Python</span>
-                  <span class="stack-chip">TypeScript</span>
-                </div>
-
-                <div class="btn-row">
-                  <a href="./docs/" class="btn btn--primary">
-                    <span>Read docs</span>
-                    <span aria-hidden="true">›</span>
-                  </a>
-                  <a href="./contact/" class="btn btn--secondary">
-                    <span>Contact us</span>
-                    <span aria-hidden="true">›</span>
-                  </a>
-                </div>
-              </div>
-
-              <!-- Dark Code Window -->
-              <div class="code-window" aria-label="Action evaluation API example">
-                <div class="code-topbar">
-                  <div class="mac-dots" aria-hidden="true">
-                    <span class="mac-dot mac-dot--red"></span>
-                    <span class="mac-dot mac-dot--yellow"></span>
-                    <span class="mac-dot mac-dot--green"></span>
-                  </div>
-                  <div class="code-tabs" role="tablist" aria-label="Code language">
-                    <button type="button" class="code-tab" role="tab" aria-selected="true" data-code-tab="curl">
-                      cURL
-                    </button>
-                    <button type="button" class="code-tab" role="tab" aria-selected="false" data-code-tab="python">
-                      Python
-                    </button>
-                    <button type="button" class="code-tab" role="tab" aria-selected="false" data-code-tab="node">
-                      Node.js
-                    </button>
-                  </div>
-                </div>
-
-                <div class="code-section">
-                  <div class="code-meta">
-                    <span>POST /v1/govern/evaluate</span>
-                    <button type="button" class="copy-btn" data-copy-code="active-dev-snippet">
-                      Copy
-                    </button>
-                  </div>
-                  <pre class="code-pre" data-code-req><span class="tok-m">curl</span> -X POST https://api.finuraai.org/v1/govern/evaluate \
-  -H <span class="tok-s">"Authorization: Bearer fin_sk_live_..."</span> \
-  -H <span class="tok-s">"Content-Type: application/json"</span> \
-  -d <span class="tok-s">'{
-    "agent_id": "release-agent",
-    "action_type": "deploy.production",
-    "parameters": { "service": "api", "version": "v2.14.0" },
-    "context": { "environment": "production" }
-  }'</span></pre>
-                </div>
-
-                <div class="code-section">
-                  <div class="code-meta">
-                    <span>Response</span>
-                    <span class="code-status">● 201 Created · 16 ms</span>
-                  </div>
-                  <pre class="code-pre">{
-  <span class="tok-k">"verdict"</span>: <span class="tok-s">"require_approval"</span>,
-  <span class="tok-k">"required_approvals"</span>: <span class="tok-n">2</span>,
-  <span class="tok-k">"reason"</span>: <span class="tok-s">"Production deployment requires reviewer sign-off"</span>,
-  <span class="tok-k">"audit_hash"</span>: <span class="tok-s">"sha256:9f4c8d12...3b7d20f2"</span>
-}</pre>
-                </div>
+      <!-- 5b. Film-forward section -->
+      <section class="rl-section uni-mid-section uni-mid-section--tight" aria-labelledby="film-h">
+        <div class="uni-gutter-wrap">
+          <div class="uni-film-split reveal">
+            <div class="uni-feature-copy">
+              <h2 class="uni-section-h2" id="film-h">
+                <span class="rl-muted">See it stop</span> a bad decision in 90 seconds.
+              </h2>
+              <p class="uni-feature-sub">
+                A short narrated film: one real agent incident, and how FINURA AI catches it
+                before it ships.
+              </p>
+              <div class="uni-inline-actions">
+                <button type="button" class="btn btn--dark btn--sm" data-open-film="tarq">
+                  <span>Watch the film</span>
+                  <span aria-hidden="true">▶</span>
+                </button>
               </div>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 5: Quiet Pre-Footer CTA -->
-      <section class="cta-canvas">
-        <div class="cta-inner reveal">
-          <div class="eyebrow">Get started with TARQ</div>
-          <h2 class="cta-title">
-            Autonomous agents, <span class="serif-italic">under control.</span>
-          </h2>
-          <p class="cta-sub">
-            Plug TARQ by FINURA AI into your IDEs, personal assistants, and enterprise workflows in
-            minutes.
-          </p>
-          <div class="btn-row cta-actions">
-            <button type="button" class="btn btn--primary btn--lg" data-open-demo>
-              <span>Watch demo</span>
-              <span aria-hidden="true">▶</span>
+            <button type="button" class="uni-film-frame" data-open-film="tarq" aria-label="Play the TARQ film">
+              <img src="./assets/demo-poster.jpg?v=5" alt="" loading="lazy" />
+              <span class="uni-film-play" aria-hidden="true">▶</span>
+              <span class="uni-film-cap">TARQ · 1:40</span>
             </button>
-            <a href="./contact/" class="btn btn--secondary btn--lg">
-              <span>Get in touch</span>
-              <span aria-hidden="true">›</span>
-            </a>
           </div>
+        </div>
+      </section>
+
+      <!-- 6. Minimal Choice Section + 10x10 Tuscany Metric Matrix -->
+      <section class="rl-section uni-subtle-band" id="compare">
+        <div class="uni-gutter-wrap">
+          <div class="uni-compare-head reveal">
+            <div>
+              <h2 class="uni-section-h2">
+                <span class="rl-muted">Start where</span> you are.
+              </h2>
+              <p class="uni-head-sub">
+                Adopt one product today — run both on the same FINURA AI core tomorrow.
+              </p>
+            </div>
+            <div class="uni-matrix-badge" aria-label="100% deterministic policy gate coverage">
+              <div class="uni-dot-matrix" data-dot-matrix aria-hidden="true"></div>
+              <span class="uni-matrix-lbl"><strong>100%</strong> governed path</span>
+            </div>
+          </div>
+
+          <div class="uni-compare-grid reveal">
+            <div class="uni-compare-col">
+              <div class="uni-card-brand-row">
+                <img src="./assets/tarq-logo.svg" alt="" width="20" height="20" />
+                <h3 class="uni-card-title">TARQ</h3>
+              </div>
+              <ul class="uni-clean-list">
+                <li>Teams using Claude Code, Cursor, Codex, or Antigravity</li>
+                <li>Custom agents &amp; internal MCP servers</li>
+                <li>Unified kill switch &amp; audit control plane</li>
+              </ul>
+              <a href="./contact/" class="rl-text-link">Get access <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="uni-compare-col">
+              <div class="uni-card-brand-row">
+                <img src="./assets/agent-mesh-logo.svg" alt="" width="20" height="20" />
+                <h3 class="uni-card-title">Agent Mesh</h3>
+              </div>
+              <ul class="uni-clean-list">
+                <li>Ready automation with zero engineering setup</li>
+                <li>Support, finance, HR, legal &amp; ops teams</li>
+                <li>Slack/Web approvals with cited private docs</li>
+              </ul>
+              <a href="./contact/" class="rl-text-link">
+                Get access <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="uni-shared-core reveal">
+            <span class="uni-shared-lbl">Shared FINURA AI Core</span>
+            <div class="uni-shared-items">
+              <span>Policy Gate</span>
+              <span>PII Redaction</span>
+              <span>Human Sign-off</span>
+              <span>SHA-256 Proof</span>
+              <span>Cloud / Self-Host</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Quiet FAQ -->
+      <section class="rl-section rl-section--faq" aria-labelledby="faq-heading">
+        <div class="uni-gutter-wrap">
+          <div class="rl-faq-grid reveal">
+            <div>
+              <h2 class="uni-section-h2" id="faq-heading">
+                <span class="rl-muted">Common</span> questions
+              </h2>
+            </div>
+
+            <div class="rl-faq-list">
+              <details class="rl-faq-item" open>
+                <summary>How are TARQ and Agent Mesh related?</summary>
+                <p>
+                  FINURA AI is the parent company and shared governance engine. TARQ secures your
+                  existing agents and IDEs; Agent Mesh delivers born-governed agents on that same
+                  engine.
+                </p>
+              </details>
+
+              <details class="rl-faq-item">
+                <summary>Can we use both products together?</summary>
+                <p>
+                  Yes. Engineering teams run TARQ on coding tools and custom agents while business
+                  teams run Agent Mesh — all under one audit standard.
+                </p>
+              </details>
+
+              <details class="rl-faq-item">
+                <summary>Do you train on our code or documents?</summary>
+                <p>
+                  No. Data stays strictly scoped to your tenant with encryption at rest, PII
+                  redaction, and instant deletion controls.
+                </p>
+              </details>
+
+              <details class="rl-faq-item">
+                <summary>How do we get started?</summary>
+                <p>
+                  Email <a href="mailto:hello@finuraai.org" class="uni-inline-link">hello@finuraai.org</a>
+                  for access and plans across both products, or view
+                  <a href="./pricing/" class="uni-inline-link">TARQ pricing</a>.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Dark Polarity-Flip Closer with Cursor-Reactive Edge Fields -->
+      <section class="uni-dark-closer" data-field-zone>
+        <div class="finura-field finura-field--left finura-field--closer" data-finura-field="tarq" data-variant="dark" aria-hidden="true">
+          <canvas></canvas>
+        </div>
+        <div class="finura-field finura-field--right finura-field--closer" data-finura-field="mesh" data-variant="dark" aria-hidden="true">
+          <canvas></canvas>
+        </div>
+
+        <div class="rl-container uni-closer-inner reveal">
+          <h2 class="uni-closer-h2">
+            <span class="rl-dark-muted">Bring agents to work.</span>
+            <span class="rl-dark-bright">Without the <span class="serif-italic uni-closer-accent">worry.</span></span>
+          </h2>
+          <form class="uni-capture" id="access-form" novalidate>
+            <label class="uni-sr" for="access-email">Work email</label>
+            <input type="email" id="access-email" name="email" placeholder="you@company.com" autocomplete="email" required />
+            <button type="submit" id="access-submit">Request access <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="uni-capture-note" id="access-note" role="status" aria-live="polite">
+            Replies come from hello@finuraai.org · No spam, ever
+          </p>
         </div>
       </section>
     </main>
 
-    <!-- Quiet Stone Footer -->
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-top">
-          <div>
-            <a href="./" class="brand brand--dual" aria-label="FINURA AI — TARQ Governance Layer">
-              <span class="brand-parent">
-                <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="26" height="26" />
-                <img src="./assets/wordmark.svg" alt="FINURA AI" class="brand-wordmark" height="14" />
-              </span>
-              <span class="brand-sep" aria-hidden="true"></span>
-              <span class="brand-product">
-                <img src="./assets/tarq-logo.svg" alt="" class="brand-product-mark" width="17" height="17" />
-                <span class="brand-product-name">TARQ</span>
-              </span>
+    <!-- 9. High-Contrast Parent Company Dark Footer -->
+    <footer class="rl-footer uni-footer">
+      <div class="uni-gutter-wrap">
+        <div class="rl-footer-top">
+          <div class="rl-footer-brand-col">
+            <a href="./" class="brand" aria-label="FINURA AI home">
+              <img src="./assets/logo-mark.svg" alt="" class="brand-mark" width="24" height="24" />
+              <img src="./assets/wordmark-light.svg" alt="FINURA AI" class="brand-wordmark" height="13" />
             </a>
-            <p class="footer-tagline">
-              FINURA AI — creators of TARQ, the Zero-Trust governance layer and multi-tool connector
-              for personal assistants, coding IDEs, and enterprise agent workflows.
+            <p class="rl-footer-note">
+              Trust infrastructure for autonomous AI — home to TARQ and Agent Mesh.
             </p>
-            <div class="social-row">
-              <a href="mailto:hello@finuraai.org" class="social-btn" aria-label="Email FINURA AI">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <div class="rl-footer-social">
+              <a href="mailto:hello@finuraai.org" aria-label="Email FINURA AI">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                   <rect x="3" y="5" width="18" height="14" rx="2" />
                   <path d="M3 7l9 6 9-6" />
                 </svg>
@@ -614,55 +669,55 @@
           </div>
 
           <div>
-            <h3 class="footer-col-title">Product</h3>
-            <ul class="footer-list">
-              <li><a href="./console/">Control Plane UI</a></li>
-              <li><a href="#control">Control layer</a></li>
-              <li><a href="#workflows">Workflows</a></li>
+            <h3 class="rl-footer-title">Products</h3>
+            <ul class="rl-footer-links">
+              <li><a href="#tarq">TARQ</a></li>
+              <li><a href="#agent-mesh">Agent Mesh</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="rl-footer-title">Resources</h3>
+            <ul class="rl-footer-links">
               <li><a href="./pricing/">Pricing</a></li>
+              <li><a href="./watch/">TARQ film (1:40)</a></li>
+              <li><a href="#watch-mesh" data-open-film="mesh">Agent Mesh film (1:40)</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 class="footer-col-title">Developers</h3>
-            <ul class="footer-list">
-              <li><a href="./docs/">Quickstart</a></li>
-              <li><a href="./docs/#evaluate">Action Gate API</a></li>
-              <li><a href="./docs/#halt">Kill Switch</a></li>
-              <li><a href="./docs/#replay">Audit replay</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 class="footer-col-title">Company</h3>
-            <ul class="footer-list">
-              <li><a href="./docs/#deploy">Deployment</a></li>
+            <h3 class="rl-footer-title">Company</h3>
+            <ul class="rl-footer-links">
               <li><a href="./contact/">Contact</a></li>
+              <li><a href="mailto:hello@finuraai.org">hello@finuraai.org</a></li>
             </ul>
           </div>
         </div>
 
-        <div class="footer-bottom">
-          <span>© 2026 FINURA AI · TARQ Governance Layer</span>
-          <div class="footer-legal">
-            <a href="./docs/">Docs</a>
-            <a href="./pricing/">Pricing</a>
-            <a href="./contact/">Contact</a>
+        <div class="rl-footer-bottom">
+          <span>© 2026 FINURA AI. All rights reserved.</span>
+          <div class="rl-footer-badges">
+            <span>Zero-Trust RLS</span>
+            <span>SHA-256 Audit</span>
+            <span>ISO 42001 · EU AI Act · DPDP</span>
           </div>
         </div>
       </div>
     </footer>
 
-    <!-- Minimalist Cinema Video Modal -->
-    <dialog id="demo-modal" class="demo-modal" aria-label="FINURA AI — TARQ 4K product demo">
+    <!-- Unified Dual-Film Cinema Lightbox -->
+    <dialog id="demo-modal" class="demo-modal" closedby="any" aria-label="FINURA AI product films">
       <div class="demo-modal-head">
-        <span class="demo-modal-title">
-          <img src="./assets/logo-mark.svg" alt="" width="17" height="17" />
-          <span>FINURA AI</span>
-          <span style="opacity:0.45">·</span>
-          <img src="./assets/tarq-logo.svg" alt="" width="17" height="17" />
-          <span>TARQ · Why Autonomous Agents Need Governance (4K · 1:40)</span>
-        </span>
+        <div class="uni-modal-tabs" role="tablist" aria-label="Select product film">
+          <button type="button" class="uni-modal-tab" role="tab" aria-selected="true" data-film-tab="tarq">
+            <img src="./assets/tarq-logo.svg" alt="" width="15" height="15" />
+            <span>TARQ · 1:40</span>
+          </button>
+          <button type="button" class="uni-modal-tab" role="tab" aria-selected="false" data-film-tab="mesh">
+            <img src="./assets/agent-mesh-logo-dark.svg" alt="" width="15" height="15" />
+            <span>Agent Mesh · 1:40</span>
+          </button>
+        </div>
         <button type="button" class="demo-modal-close" data-close-demo aria-label="Close video">✕</button>
       </div>
       <div class="demo-video-wrap">
@@ -677,6 +732,6 @@
       </div>
     </dialog>
 
-    <script src="./assets/app.js?v=3"></script>
+    <script src="./assets/app.js?v=9"></script>
   </body>
 </html>

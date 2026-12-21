@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 44" fill="none">
+  <!-- High-contrast light variant of the geometric thin-stroke FINURA AI wordmark -->
+  <g stroke="#F3EAE0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- F -->
+    <path d="M8 38 V15 C8 9 13 6 19 6 H28"/>
+    <path d="M8 22 H25"/>
+    <!-- I -->
+    <path d="M51 6 H67 M59 6 V38 M51 38 H67"/>
+    <!-- N (rounded arch) -->
+    <path d="M93 38 V19 C93 10.5 99 6 107 6 C115 6 121 10.5 121 19 V38"/>
+    <!-- U (rounded cup with right stem) -->
+    <path d="M148 6 V24 C148 33 154 38 162 38 C170 38 176 33 176 24 V6 M176 24 V38"/>
+    <!-- R -->
+    <path d="M204 38 V6 H219 C226.5 6 231 10 231 15.5 C231 21 226.5 25 219 25 H204"/>
+    <path d="M219 25 L231 38"/>
+    <!-- A (rounded arch) -->
+    <path d="M259 38 V19 C259 10.5 265 6 273 6 C281 6 287 10.5 287 19 V38"/>
+    <path d="M259 24 H287"/>
+
+    <!-- AI (with spacious word gap) -->
+    <!-- A -->
+    <path d="M348 38 V19 C348 10.5 354 6 362 6 C370 6 376 10.5 376 19 V38"/>
+    <path d="M348 24 H376"/>
+    <!-- I -->
+    <path d="M404 6 H420 M412 6 V38 M404 38 H420"/>
+  </g>
+</svg>
