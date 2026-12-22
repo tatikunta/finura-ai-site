@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subprocessors — FINURA AI</title>
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo-mark.svg" />
+    <link rel="stylesheet" href="../../assets/styles.css?v=9" />
+  </head>
+  <body class="page-minimal">
+    <header class="site-header site-header--minimal">
+      <div class="rl-container rl-nav-inner">
+        <a href="../../" class="brand" aria-label="FINURA AI home">
+          <img src="../../assets/logo-mark.svg" alt="" class="brand-mark" width="24" height="24" />
+          <img src="../../assets/wordmark.svg" alt="FINURA AI" class="brand-wordmark" height="13" />
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../../trust/" class="nav-link">Trust</a>
+          <a href="../../status/" class="nav-link">Status</a>
+          <a href="../dpa/" class="nav-link">DPA</a>
+          <a href="./" class="nav-link" aria-current="page">Subprocessors</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="../../contact/?plan=pilot" class="btn btn--dark btn--sm">Start 30-day pilot</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="rl-section" style="padding: 64px 0 88px">
+        <div class="rl-container" style="max-width: 900px">
+          <span class="rl-kicker">Transparency · Managed Cloud Infrastructure</span>
+          <h1 class="rl-h1" style="font-size: clamp(32px, 4vw, 48px)">Authorized Subprocessors</h1>
+          <p class="rl-hero-sub" style="max-width: 660px">
+            Subprocessors used to deliver FINURA AI's managed cloud control plane. Customers
+            deploying TARQ self-hosted in their own VPC use zero external FINURA AI subprocessors.
+          </p>
+
+          <div class="rl-vignette rl-vignette--wide" style="margin-top: 32px">
+            <div class="rl-vig-head">
+              <span>Subprocessor</span>
+              <span>Purpose &amp; Region</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">Google Cloud Platform (Cloud Run, Cloud SQL, Cloud KMS)</span>
+              <span class="rl-tag rl-tag--soft">Compute, Postgres &amp; KMS · asia-south1 / asia-southeast1</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">GitHub Pages / Fastly CDN</span>
+              <span class="rl-tag rl-tag--soft">Static marketing &amp; console asset hosting · Global</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">Customer-Configured LLM Providers (BYOK)</span>
+              <span class="rl-tag rl-tag--soft">Optional; only when customer enables proxy forwarding</span>
+            </div>
+          </div>
+
+          <p class="rl-body" style="margin-top: 20px">
+            To subscribe to 30-day advance subprocessor change notifications, email
+            <a href="mailto:security@finuraai.org" style="color:var(--accent-ink)">security@finuraai.org</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rl-footer">
+      <div class="rl-container">
+        <div class="rl-footer-bottom" style="border-top: none; padding-top: 0">
+          <span>© 2026 FINURA AI · security@finuraai.org</span>
+          <div class="rl-footer-badges">
+            <a href="../../trust/" style="color:#d6cbc1">Trust Center</a>
+            <a href="../dpa/" style="color:#d6cbc1">DPA</a>
+            <a href="../../status/" style="color:#d6cbc1">Status</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

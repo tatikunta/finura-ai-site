@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Status — FINURA AI · TARQ</title>
+    <meta name="description" content="Real-time operational status and live endpoint probes for FINURA AI — TARQ." />
+    <link rel="icon" type="image/svg+xml" href="../assets/logo-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css?v=9" />
+  </head>
+  <body class="page-minimal">
+    <header class="site-header site-header--minimal">
+      <div class="rl-container rl-nav-inner">
+        <a href="../" class="brand brand--dual" aria-label="FINURA AI — TARQ">
+          <span class="brand-parent">
+            <img src="../assets/logo-mark.svg" alt="" class="brand-mark" width="24" height="24" />
+            <img src="../assets/wordmark.svg" alt="FINURA AI" class="brand-wordmark" height="13" />
+          </span>
+          <span class="brand-sep" aria-hidden="true"></span>
+          <span class="brand-product">
+            <img src="../assets/tarq-logo.svg" alt="" class="brand-product-mark" width="16" height="16" />
+            <span class="brand-product-name">TARQ</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../" class="nav-link">Home</a>
+          <a href="../trust/" class="nav-link">Trust</a>
+          <a href="./" class="nav-link" aria-current="page">Status</a>
+          <a href="../docs/" class="nav-link">Docs</a>
+          <a href="../pricing/" class="nav-link">Pricing</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="../contact/?plan=pilot" class="btn btn--dark btn--sm">Start 30-day pilot</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="rl-hero" style="padding: 64px 0 56px">
+        <div class="rl-container">
+          <span class="rl-kicker">Operational Status &amp; SLOs</span>
+          <h1 class="rl-h1" style="max-width: 740px">
+            <span class="rl-muted">FINURA AI · TARQ</span>
+            <span class="rl-strong">Live System Status</span>
+          </h1>
+          <p class="rl-hero-sub" style="max-width: 560px">
+            Live client-side health probes against TARQ public endpoints. GA availability target:
+            <strong>99.9%</strong> · p99 evaluation latency target: <strong>&lt;150 ms</strong>.
+          </p>
+
+          <div class="rl-vignette rl-vignette--wide" style="margin-top: 36px; max-width: 780px">
+            <div class="rl-vig-head">
+              <span>Live Component Probes</span>
+              <span class="rl-mono-soft" id="probe-ts">Checking…</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">Marketing Site &amp; Console (finuraai.org)</span>
+              <span class="rl-status-pill rl-status-pill--green">Operational</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">TARQ API Liveness (api.finuraai.org/healthz)</span>
+              <span class="rl-status-pill rl-status-pill--amber" id="st-healthz">Probing…</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">TARQ API Readiness (api.finuraai.org/readyz)</span>
+              <span class="rl-status-pill rl-status-pill--amber" id="st-readyz">Probing…</span>
+            </div>
+            <div class="rl-vig-row">
+              <span class="rl-vig-name">Ed25519 Public JWKS (/.well-known/tarq-jwks.json)</span>
+              <span class="rl-status-pill rl-status-pill--amber" id="st-jwks">Probing…</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rl-footer">
+      <div class="rl-container">
+        <div class="rl-footer-bottom" style="border-top: none; padding-top: 0">
+          <span>© 2026 FINURA AI · Incident contact: security@finuraai.org</span>
+          <div class="rl-footer-badges">
+            <a href="../trust/" style="color:#d6cbc1">Trust Center</a>
+            <a href="../legal/dpa/" style="color:#d6cbc1">DPA</a>
+            <a href="../legal/subprocessors/" style="color:#d6cbc1">Subprocessors</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (async () => {
+        const API = 'https://api.finuraai.org';
+        const checks = [
+          ['st-healthz', `${API}/healthz`],
+          ['st-readyz', `${API}/readyz`],
+          ['st-jwks', `${API}/.well-known/tarq-jwks.json`],
+        ];
+        const tsEl = document.getElementById('probe-ts');
+        if (tsEl) tsEl.textContent = `Checked ${new Date().toISOString().slice(11, 19)} UTC`;
+        for (const [id, url] of checks) {
+          const el = document.getElementById(id);
+          if (!el) continue;
+          const t0 = performance.now();
+          try {
+            const res = await fetch(url, { mode: 'cors', cache: 'no-store' });
+            const ms = Math.round(performance.now() - t0);
+            if (res.ok) {
+              el.className = 'rl-status-pill rl-status-pill--green';
+              el.textContent = `Operational (${ms} ms)`;
+            } else {
+              el.className = 'rl-status-pill rl-status-pill--red';
+              el.textContent = `Degraded (HTTP ${res.status})`;
+            }
+          } catch {
+            el.className = 'rl-status-pill rl-status-pill--amber';
+            el.textContent = 'Provisioning / Pending DNS';
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>
