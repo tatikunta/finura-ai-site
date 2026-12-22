@@ -1,0 +1,6 @@
+Contact: mailto:security@finuraai.org
+Contact: mailto:hello@finuraai.org
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://finuraai.org/.well-known/security.txt
+Policy: https://finuraai.org/trust/
